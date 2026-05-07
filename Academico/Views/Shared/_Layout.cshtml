@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Acadêmico</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a class="brand" asp-controller="Home" asp-action="Contact">Acadêmico</a>
+        <a asp-controller="Home" asp-action="Contact">Contato</a>
+        <a asp-controller="Home" asp-action="Privacy">Privacy</a>
+        <a asp-controller="Aluno" asp-action="Index">Aluno</a>
+    </nav>
+</header>
+<main class="container">
+    @RenderBody()
+</main>
+<footer>
+    &copy; 2026 - Acadêmico - <a asp-controller="Home" asp-action="Privacy">Privacy</a>
+</footer>
+@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,9 @@
+@model Academico.Models.Aluno
+@{ ViewData["Title"] = "Aluno"; }
+<h1>Cadastro de Aluno</h1>
+<form asp-action="Create" method="post">
+    <partial name="_Form" model="Model" />
+    <input type="submit" value="Finalizar Cadastro" class="btn btn-success" />
+    <a asp-action="Index" class="btn btn-info">Retornar a lista de Alunos</a>
+</form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

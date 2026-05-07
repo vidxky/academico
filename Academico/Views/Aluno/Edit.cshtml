@@ -1,0 +1,9 @@
+@model Academico.Models.Aluno
+@{ ViewData["Title"] = "Editando Aluno"; }
+<h1>Editar Aluno</h1>
+<form asp-action="Edit" method="post">
+    <partial name="_Form" model="Model" />
+    <input type="submit" value="Gravar Alterações" class="btn btn-primary" />
+    <a asp-action="Index" class="btn btn-info">Voltar</a>
+</form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }
